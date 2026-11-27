@@ -1,0 +1,9 @@
+{
+  "name": "langapp",
+  "private": true,
+  "workspaces": ["backend"],
+  "scripts": {
+    "test": "npm --workspace backend run test",
+    "typecheck": "npm --workspace backend run typecheck"
+  }
+}
